@@ -9,15 +9,15 @@
   <key id="d1" for="node" attr.name="description" attr.type="string" />
   <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
   <graph edgedefault="undirected">
-    <node id="&quot;ALICE&quot;">
-      <data key="d0">"PERSON"</data>
-      <data key="d1">"Alice is an employee at Google, a technology company."</data>
+    <node id="&quot;GOOGLE&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Google is a technology company with its headquarters in Mountain View."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d3">[{"level": 0, "cluster": 0}]</data>
     </node>
-    <node id="&quot;GOOGLE&quot;">
-      <data key="d0">"ORGANIZATION"</data>
-      <data key="d1">"Google is a technology company with headquarters in Mountain View."</data>
+    <node id="&quot;ALICE&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Alice is an employee of Google."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d3">[{"level": 0, "cluster": 0}]</data>
     </node>
@@ -27,78 +27,72 @@
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d3">[{"level": 0, "cluster": 0}]</data>
     </node>
-    <node id="&quot;BOB&quot;">
-      <data key="d0">"PERSON"</data>
-      <data key="d1">"Bob is an employee at Microsoft, a technology company."</data>
-      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
-      <data key="d3">[{"level": 0, "cluster": 1}]</data>
-    </node>
     <node id="&quot;MICROSOFT&quot;">
       <data key="d0">"ORGANIZATION"</data>
-      <data key="d1">"Microsoft is a technology company located in Redmond."</data>
+      <data key="d1">"Microsoft is a technology company with its headquarters in Redmond."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
-      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;BOB&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Bob is an employee of Microsoft."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
     </node>
     <node id="&quot;REDMOND&quot;">
       <data key="d0">"GEO"</data>
-      <data key="d1">"Redmond is a location where Microsoft is headquartered."</data>
+      <data key="d1">"Redmond is a location where Microsoft is located."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
-      <data key="d3">[{"level": 0, "cluster": 1}]</data>
     </node>
-    <node id="&quot;COMPANY&quot;">
+    <node id="&quot;ENTITY TYPES&quot;">
       <data key="d0">"CONCEPT"</data>
-      <data key="d1">"Company refers to a business organization."</data>
+      <data key="d1">"Entity types refer to the categories of entities extracted from the text."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
     </node>
-    <node id="&quot;HEADQUARTERS&quot;">
+    <node id="&quot;TEXT&quot;">
       <data key="d0">"CONCEPT"</data>
-      <data key="d1">"Headquarters refers to the main office or location of a company."</data>
+      <data key="d1">"Text is the input data that is analyzed to extract entities."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
     </node>
-    <node id="&quot;EMPLOYEE&quot;">
+    <node id="&quot;REAL DATA&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"Real Data is the actual data that is used to test the entity extraction process."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+    </node>
+    <node id="&quot;ENTITY EXTRACTION&quot;">
       <data key="d0">"CONCEPT"</data>
-      <data key="d1">"Employee refers to a person who works for a company."</data>
+      <data key="d1">"Entity Extraction is the process of identifying and categorizing entities in a text."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
     </node>
-    <node id="&quot;TECHNOLOGY&quot;">
+    <node id="&quot;GOOGLE HEADQUARTERS&quot;">
+      <data key="d0">"LOCATION"</data>
+      <data key="d1">"Google Headquarters is the physical location of Google in Mountain View."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
-      <data key="d1">"Google is a technology company that develops software and hardware."</data>
-      <data key="d0">"UNKNOWN"</data>
-      <data key="d3">[{"level": 0, "cluster": 0}]</data>
     </node>
-    <edge source="&quot;ALICE&quot;" target="&quot;GOOGLE&quot;">
-      <data key="d4">18.0</data>
-      <data key="d5">"Alice works at Google, a technology company."</data>
+    <node id="&quot;MICROSOFT HEADQUARTERS&quot;">
+      <data key="d0">"LOCATION"</data>
+      <data key="d1">"Microsoft Headquarters is the physical location of Microsoft in Redmond."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+    </node>
+    <edge source="&quot;GOOGLE&quot;" target="&quot;ALICE&quot;">
+      <data key="d4">16.0</data>
+      <data key="d5">"Alice works at Google, indicating an employment relationship."</data>
       <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d7">1</data>
     </edge>
     <edge source="&quot;GOOGLE&quot;" target="&quot;MOUNTAIN VIEW&quot;">
-      <data key="d4">8.0</data>
-      <data key="d5">"Google has its headquarters in Mountain View."</data>
+      <data key="d4">9.0</data>
+      <data key="d5">"Google has its headquarters in Mountain View, indicating a location relationship."</data>
       <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d7">1</data>
     </edge>
-    <edge source="&quot;GOOGLE&quot;" target="&quot;TECHNOLOGY&quot;">
-      <data key="d4">7.0</data>
-      <data key="d5">"Google is a technology company that develops software and hardware."</data>
-      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
-      <data key="d7">1</data>
-    </edge>
-    <edge source="&quot;BOB&quot;" target="&quot;MICROSOFT&quot;">
-      <data key="d4">18.0</data>
-      <data key="d5">"Bob works at Microsoft, a technology company."</data>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;BOB&quot;">
+      <data key="d4">16.0</data>
+      <data key="d5">"Bob works at Microsoft, indicating an employment relationship."</data>
       <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d7">1</data>
     </edge>
     <edge source="&quot;MICROSOFT&quot;" target="&quot;REDMOND&quot;">
-      <data key="d4">8.0</data>
-      <data key="d5">"Microsoft is located in Redmond."</data>
-      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
-      <data key="d7">1</data>
-    </edge>
-    <edge source="&quot;MICROSOFT&quot;" target="&quot;TECHNOLOGY&quot;">
-      <data key="d4">7.0</data>
-      <data key="d5">"Microsoft is also a technology company that develops software and hardware."</data>
+      <data key="d4">9.0</data>
+      <data key="d5">"Microsoft is located in Redmond, indicating a location relationship."</data>
       <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
       <data key="d7">1</data>
     </edge>
