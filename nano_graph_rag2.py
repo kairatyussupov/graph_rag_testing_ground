@@ -10,7 +10,7 @@ client = OpenAI(
 )
 
 os.environ["OPENAI_API_BASE"] = "http://localhost:8080/v1"
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = "sk-xxxxx"
 os.environ["OPENAI_VERIFY_SSL"] = "0"
 
 rag = GraphRAG("./my_graph_rag")
