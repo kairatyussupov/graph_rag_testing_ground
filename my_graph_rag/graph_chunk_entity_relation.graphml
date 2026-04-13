@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="order" attr.type="long" />
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="description" attr.type="string" />
+  <key id="d4" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d3" for="node" attr.name="clusters" attr.type="string" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;ALICE&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Alice is an employee at Google, a technology company."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;GOOGLE&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Google is a technology company with headquarters in Mountain View."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;MOUNTAIN VIEW&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"Mountain View is a location where Google has its headquarters."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;BOB&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"Bob is an employee at Microsoft, a technology company."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;MICROSOFT&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Microsoft is a technology company located in Redmond."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;REDMOND&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"Redmond is a location where Microsoft is headquartered."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;COMPANY&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Company refers to a business organization."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+    </node>
+    <node id="&quot;HEADQUARTERS&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Headquarters refers to the main office or location of a company."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+    </node>
+    <node id="&quot;EMPLOYEE&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Employee refers to a person who works for a company."</data>
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+    </node>
+    <node id="&quot;TECHNOLOGY&quot;">
+      <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d1">"Google is a technology company that develops software and hardware."</data>
+      <data key="d0">"UNKNOWN"</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <edge source="&quot;ALICE&quot;" target="&quot;GOOGLE&quot;">
+      <data key="d4">18.0</data>
+      <data key="d5">"Alice works at Google, a technology company."</data>
+      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;GOOGLE&quot;" target="&quot;MOUNTAIN VIEW&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Google has its headquarters in Mountain View."</data>
+      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;GOOGLE&quot;" target="&quot;TECHNOLOGY&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Google is a technology company that develops software and hardware."</data>
+      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;BOB&quot;" target="&quot;MICROSOFT&quot;">
+      <data key="d4">18.0</data>
+      <data key="d5">"Bob works at Microsoft, a technology company."</data>
+      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;REDMOND&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Microsoft is located in Redmond."</data>
+      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;MICROSOFT&quot;" target="&quot;TECHNOLOGY&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Microsoft is also a technology company that develops software and hardware."</data>
+      <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+  </graph>
+</graphml>
