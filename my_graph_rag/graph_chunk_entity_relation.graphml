@@ -72,6 +72,88 @@
       <data key="d1">"Microsoft Headquarters is the physical location of Microsoft in Redmond."</data>
       <data key="d2">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
     </node>
+    <node id="&quot;PRESIGHT AI HOLDING PLC&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Presight AI Holding PLC is a global big-data analytics and artificial intelligence company headquartered in Abu Dhabi, United Arab Emirates."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;G42 (GROUP 42 HOLDING)">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"G42 (Group 42 Holding) is a major UAE AI development firm and majority owner of Presight AI Holding PLC."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;ABU DHABI SECURITIES EXCHANGE (ADX)">
+      <data key="d0">"LOCATION"</data>
+      <data key="d1">"Abu Dhabi Securities Exchange (ADX) is a stock exchange where Presight AI Holding PLC is listed."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;SAMRUK-KAZYNA&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Samruk-Kazyna is a sovereign fund in Kazakhstan and has partnered with Presight AI Holding PLC to accelerate digital transformation and improve infrastructure."&lt;SEP&gt;"Samruk-Kazyna is a sovereign fund in Kazakhstan that has partnered with Presight AI Holding PLC to accelerate digital transformation and improve infrastructure."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;KAZAKHSTAN&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"Kazakhstan is a country where Presight AI Holding PLC has expanded its operations and has partnerships with local institutions."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;INTEL&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Intel is a global technology company that has partnered with Presight AI Holding PLC in the AI and analytics sectors."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;DELL&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Dell is a global technology company that has partnered with Presight AI Holding PLC in the AI and analytics sectors."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;TECHNOLOGY PARTNERS&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Technology partners in AI and analytics sectors are companies that have collaborated with Presight AI Holding PLC to expand its capabilities and market reach."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;ASTANA&quot;">
+      <data key="d0">"LOCATION"</data>
+      <data key="d1">"Astana is the capital of Kazakhstan where Presight AI Holding PLC has opened a regional office and R&amp;D laboratory."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;MINISTRY OF DIGITAL DEVELOPMENT&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Ministry of Digital Development is a government agency in Kazakhstan that has partnered with Presight AI Holding PLC to accelerate digital transformation and improve infrastructure."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;INTELLECTUAL PROPERTY&quot;">
+      <data key="d0">"CONCEPT"</data>
+      <data key="d1">"Intellectual Property refers to the rights granted to creators of original work, which Presight AI Holding PLC has developed and protected."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;R&amp;D LABORATORY&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"R&amp;D laboratory is a research and development facility established by Presight AI Holding PLC in Astana, Kazakhstan."</data>
+      <data key="d2">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;PRESIGHT AI&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"Presight AI is an artificial intelligence company."</data>
+      <data key="d2">chunk-b3ac3aa7aa4e558c3ebbc791061f0f5c</data>
+    </node>
+    <node id="&quot;ONEARABIA&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"OneArabia is a news publication that reported on Presight AI's activities."</data>
+      <data key="d2">chunk-b3ac3aa7aa4e558c3ebbc791061f0f5c</data>
+    </node>
     <edge source="&quot;GOOGLE&quot;" target="&quot;ALICE&quot;">
       <data key="d4">16.0</data>
       <data key="d5">"Alice works at Google, indicating an employment relationship."</data>
@@ -94,6 +176,72 @@
       <data key="d4">9.0</data>
       <data key="d5">"Microsoft is located in Redmond, indicating a location relationship."</data>
       <data key="d6">chunk-b2a55c55eed6da5a7939c396a81c585e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;G42 (GROUP 42 HOLDING)">
+      <data key="d4">16.0</data>
+      <data key="d5">"G42 (Group 42 Holding) is the majority owner of Presight AI Holding PLC."&lt;SEP&gt;"Presight AI Holding PLC is majority owned by G42 (Group 42 Holding)."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;ABU DHABI SECURITIES EXCHANGE (ADX)">
+      <data key="d4">7.0</data>
+      <data key="d5">"Presight AI Holding PLC is listed on the Abu Dhabi Securities Exchange (ADX)."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;SAMRUK-KAZYNA&quot;">
+      <data key="d4">18.0</data>
+      <data key="d5">"Presight AI Holding PLC has partnered with Samruk-Kazyna to accelerate digital transformation and improve infrastructure in Kazakhstan."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;INTEL&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Presight AI Holding PLC has partnered with Intel to develop AI solutions for the enterprise and government sectors."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;DELL&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Presight AI Holding PLC has partnered with Dell to develop AI solutions for the enterprise and government sectors."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;TECHNOLOGY PARTNERS&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Presight AI Holding PLC has collaborated with technology partners in AI and analytics sectors to expand its capabilities and market reach."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;ASTANA&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Presight AI Holding PLC has established a regional office and R&amp;D laboratory in Astana, Kazakhstan."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;MINISTRY OF DIGITAL DEVELOPMENT&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Presight AI Holding PLC has partnered with the Ministry of Digital Development to accelerate digital transformation and improve infrastructure in Kazakhstan."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;INTELLECTUAL PROPERTY&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Presight AI Holding PLC has developed and protected intellectual property through its AI solutions and research and development activities."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PRESIGHT AI HOLDING PLC&quot;" target="&quot;R&amp;D LABORATORY&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Presight AI Holding PLC has established a R&amp;D laboratory in Astana, Kazakhstan to develop AI solutions and conduct research."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ABU DHABI SECURITIES EXCHANGE (ADX)" target="&quot;KAZAKHSTAN&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"The Abu Dhabi Securities Exchange (ADX) is a significant financial hub that connects Presight AI Holding PLC to global markets and has a presence in Kazakhstan."</data>
+      <data key="d6">chunk-d56facfbe37ff19bc9290feab8a62fe1</data>
       <data key="d7">1</data>
     </edge>
   </graph>

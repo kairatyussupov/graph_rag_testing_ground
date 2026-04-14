@@ -1,23 +1,31 @@
 {
   "0": {
-    "report_string": "# Google and Mountain View Community\n\nThe community revolves around Google, which has its headquarters in Mountain View. Alice, an employee of Google, is associated with the company. The location relationship between Google and Mountain View is significant, indicating a strong connection between the two entities.\n\n## Google's presence in Mountain View\n\nGoogle's headquarters in Mountain View is a significant aspect of this community. As a major technology company, Google's presence can have a significant impact on the surrounding area and its residents. The fact that Google has its headquarters in Mountain View indicates a strong connection between the company and the location.\n\n## Alice's role in the community\n\nAlice, an employee of Google, is an individual associated with the company. Her employment relationship with Google suggests that she plays a role in the company's operations, potentially influencing the community. However, without further information about Alice's specific role, it is difficult to determine the extent of her impact on the community.\n\n## Location relationship between Google and Mountain View\n\nThe location relationship between Google and Mountain View is significant, indicating a strong connection between the two entities. This relationship could have an impact on the community, potentially influencing the local economy, housing, and transportation. The presence of Google in Mountain View could also attract new businesses and residents to the area.",
+    "report_string": "# Presight AI Holding PLC and Google Community\n\nThe community revolves around Presight AI Holding PLC, which is listed on the Abu Dhabi Securities Exchange (ADX) and has partnerships with local institutions in Kazakhstan. Google is an organization with its headquarters in Mountain View, and Alice is an employee of Google. The community's structure is centered around the relationships between these entities.\n\n## Presight AI Holding PLC's listing on Abu Dhabi Securities Exchange\n\nPresight AI Holding PLC is listed on the Abu Dhabi Securities Exchange (ADX), which is a significant financial hub that connects the company to global markets. This listing suggests that Presight AI Holding PLC is a publicly traded company with a presence in the global financial market.\n\n## Google's headquarters in Mountain View\n\nGoogle has its headquarters in Mountain View, indicating a location relationship between the company and the city. This could suggest that Google has a significant presence in the area and may have business activities or partnerships with local entities.\n\n## Alice's employment at Google\n\nAlice is an employee of Google, indicating an employment relationship between the two entities. This suggests that Alice may have insight into Google's business operations and could potentially be involved in business-related activities or partnerships.\n\n## Partnerships with local institutions in Kazakhstan\n\nPresight AI Holding PLC has partnerships with local institutions in Kazakhstan, suggesting that the company is expanding its operations in the country. This could indicate that Presight AI Holding PLC is involved in business activities or partnerships in Kazakhstan.\n\n## Relationship between Abu Dhabi Securities Exchange and Kazakhstan\n\nThe Abu Dhabi Securities Exchange (ADX) is connected to Kazakhstan, suggesting that there may be business-related activities or partnerships between the two entities. This could indicate that Presight AI Holding PLC is involved in international business activities.",
     "report_json": {
-      "title": "Google and Mountain View Community",
-      "summary": "The community revolves around Google, which has its headquarters in Mountain View. Alice, an employee of Google, is associated with the company. The location relationship between Google and Mountain View is significant, indicating a strong connection between the two entities.",
-      "rating": 3.0,
-      "rating_explanation": "The impact severity rating is moderate due to the presence of a major technology company and its headquarters in a specific location.",
+      "title": "Presight AI Holding PLC and Google Community",
+      "summary": "The community revolves around Presight AI Holding PLC, which is listed on the Abu Dhabi Securities Exchange (ADX) and has partnerships with local institutions in Kazakhstan. Google is an organization with its headquarters in Mountain View, and Alice is an employee of Google. The community's structure is centered around the relationships between these entities.",
+      "rating": 3.5,
+      "rating_explanation": "The impact severity rating is moderate due to the potential for business-related activities and partnerships in the community.",
       "findings": [
         {
-          "summary": "Google's presence in Mountain View",
-          "explanation": "Google's headquarters in Mountain View is a significant aspect of this community. As a major technology company, Google's presence can have a significant impact on the surrounding area and its residents. The fact that Google has its headquarters in Mountain View indicates a strong connection between the company and the location."
+          "summary": "Presight AI Holding PLC's listing on Abu Dhabi Securities Exchange",
+          "explanation": "Presight AI Holding PLC is listed on the Abu Dhabi Securities Exchange (ADX), which is a significant financial hub that connects the company to global markets. This listing suggests that Presight AI Holding PLC is a publicly traded company with a presence in the global financial market."
         },
         {
-          "summary": "Alice's role in the community",
-          "explanation": "Alice, an employee of Google, is an individual associated with the company. Her employment relationship with Google suggests that she plays a role in the company's operations, potentially influencing the community. However, without further information about Alice's specific role, it is difficult to determine the extent of her impact on the community."
+          "summary": "Google's headquarters in Mountain View",
+          "explanation": "Google has its headquarters in Mountain View, indicating a location relationship between the company and the city. This could suggest that Google has a significant presence in the area and may have business activities or partnerships with local entities."
         },
         {
-          "summary": "Location relationship between Google and Mountain View",
-          "explanation": "The location relationship between Google and Mountain View is significant, indicating a strong connection between the two entities. This relationship could have an impact on the community, potentially influencing the local economy, housing, and transportation. The presence of Google in Mountain View could also attract new businesses and residents to the area."
+          "summary": "Alice's employment at Google",
+          "explanation": "Alice is an employee of Google, indicating an employment relationship between the two entities. This suggests that Alice may have insight into Google's business operations and could potentially be involved in business-related activities or partnerships."
+        },
+        {
+          "summary": "Partnerships with local institutions in Kazakhstan",
+          "explanation": "Presight AI Holding PLC has partnerships with local institutions in Kazakhstan, suggesting that the company is expanding its operations in the country. This could indicate that Presight AI Holding PLC is involved in business activities or partnerships in Kazakhstan."
+        },
+        {
+          "summary": "Relationship between Abu Dhabi Securities Exchange and Kazakhstan",
+          "explanation": "The Abu Dhabi Securities Exchange (ADX) is connected to Kazakhstan, suggesting that there may be business-related activities or partnerships between the two entities. This could indicate that Presight AI Holding PLC is involved in international business activities."
         }
       ]
     },
@@ -29,19 +37,122 @@
         "\"MOUNTAIN VIEW\""
       ],
       [
+        "\"ABU DHABI SECURITIES EXCHANGE (ADX)",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
         "\"ALICE\"",
         "\"GOOGLE\""
+      ],
+      [
+        "\"ABU DHABI SECURITIES EXCHANGE (ADX)",
+        "\"KAZAKHSTAN\""
       ]
     ],
     "nodes": [
+      "\"ABU DHABI SECURITIES EXCHANGE (ADX)",
+      "\"KAZAKHSTAN\"",
       "\"GOOGLE\"",
       "\"MOUNTAIN VIEW\"",
       "\"ALICE\""
     ],
     "chunk_ids": [
-      "chunk-b2a55c55eed6da5a7939c396a81c585e"
+      "chunk-b2a55c55eed6da5a7939c396a81c585e",
+      "chunk-d56facfbe37ff19bc9290feab8a62fe1"
     ],
     "occurrence": 1.0,
+    "sub_communities": []
+  },
+  "1": {
+    "report_string": "# Presight AI Holding PLC and Technology Partners\n\nThe community revolves around Presight AI Holding PLC, a global big-data analytics and artificial intelligence company, and its technology partners. The company has established partnerships with Dell, Intel, and other organizations to develop AI solutions for the enterprise and government sectors.\n\n## Presight AI Holding PLC as the central entity\n\nPresight AI Holding PLC is the central entity in this community, serving as a global big-data analytics and artificial intelligence company. The company has established partnerships with other organizations to develop AI solutions for various sectors. Its presence in Abu Dhabi and Astana, Kazakhstan, suggests its significant role in the region's digital transformation. The company's partnerships with technology giants like Dell and Intel demonstrate its ability to drive innovation and growth.\n\n## G42 (Group 42 Holding) as the majority owner\n\nG42 (Group 42 Holding) is the majority owner of Presight AI Holding PLC, indicating its significant influence over the company's operations and direction. G42's involvement in the AI development sector suggests its potential to drive innovation and growth in the region. The relationship between G42 and Presight AI Holding PLC could be crucial in understanding the dynamics of this community.\n\n## Partnership with Ministry of Digital Development\n\nPresight AI Holding PLC has partnered with the Ministry of Digital Development to accelerate digital transformation and improve infrastructure in Kazakhstan. This partnership demonstrates the company's commitment to contributing to the country's digital development and its ability to collaborate with government agencies.\n\n## R&D laboratory in Astana, Kazakhstan\n\nPresight AI Holding PLC has established a research and development laboratory in Astana, Kazakhstan, which suggests its significant investment in the region's digital transformation. The laboratory's focus on AI solutions could lead to innovative products and services that drive growth and development in the region.\n\n## Samruk-Kazyna as a sovereign fund partner\n\nSamruk-Kazyna, a sovereign fund in Kazakhstan, has partnered with Presight AI Holding PLC to accelerate digital transformation and improve infrastructure in the country. This partnership demonstrates the company's ability to collaborate with government agencies and sovereign funds to drive growth and development.",
+    "report_json": {
+      "title": "Presight AI Holding PLC and Technology Partners",
+      "summary": "The community revolves around Presight AI Holding PLC, a global big-data analytics and artificial intelligence company, and its technology partners. The company has established partnerships with Dell, Intel, and other organizations to develop AI solutions for the enterprise and government sectors.",
+      "rating": 6.5,
+      "rating_explanation": "The impact severity rating is moderate due to the potential for innovative solutions and partnerships to drive growth and digital transformation.",
+      "findings": [
+        {
+          "summary": "Presight AI Holding PLC as the central entity",
+          "explanation": "Presight AI Holding PLC is the central entity in this community, serving as a global big-data analytics and artificial intelligence company. The company has established partnerships with other organizations to develop AI solutions for various sectors. Its presence in Abu Dhabi and Astana, Kazakhstan, suggests its significant role in the region's digital transformation. The company's partnerships with technology giants like Dell and Intel demonstrate its ability to drive innovation and growth."
+        },
+        {
+          "summary": "G42 (Group 42 Holding) as the majority owner",
+          "explanation": "G42 (Group 42 Holding) is the majority owner of Presight AI Holding PLC, indicating its significant influence over the company's operations and direction. G42's involvement in the AI development sector suggests its potential to drive innovation and growth in the region. The relationship between G42 and Presight AI Holding PLC could be crucial in understanding the dynamics of this community."
+        },
+        {
+          "summary": "Partnership with Ministry of Digital Development",
+          "explanation": "Presight AI Holding PLC has partnered with the Ministry of Digital Development to accelerate digital transformation and improve infrastructure in Kazakhstan. This partnership demonstrates the company's commitment to contributing to the country's digital development and its ability to collaborate with government agencies."
+        },
+        {
+          "summary": "R&D laboratory in Astana, Kazakhstan",
+          "explanation": "Presight AI Holding PLC has established a research and development laboratory in Astana, Kazakhstan, which suggests its significant investment in the region's digital transformation. The laboratory's focus on AI solutions could lead to innovative products and services that drive growth and development in the region."
+        },
+        {
+          "summary": "Samruk-Kazyna as a sovereign fund partner",
+          "explanation": "Samruk-Kazyna, a sovereign fund in Kazakhstan, has partnered with Presight AI Holding PLC to accelerate digital transformation and improve infrastructure in the country. This partnership demonstrates the company's ability to collaborate with government agencies and sovereign funds to drive growth and development."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 1",
+    "edges": [
+      [
+        "\"PRESIGHT AI HOLDING PLC\"",
+        "\"R&D LABORATORY\""
+      ],
+      [
+        "\"ABU DHABI SECURITIES EXCHANGE (ADX)",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
+        "\"PRESIGHT AI HOLDING PLC\"",
+        "\"TECHNOLOGY PARTNERS\""
+      ],
+      [
+        "\"G42 (GROUP 42 HOLDING)",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
+        "\"MINISTRY OF DIGITAL DEVELOPMENT\"",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
+        "\"INTELLECTUAL PROPERTY\"",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
+        "\"INTEL\"",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
+        "\"PRESIGHT AI HOLDING PLC\"",
+        "\"SAMRUK-KAZYNA\""
+      ],
+      [
+        "\"DELL\"",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ],
+      [
+        "\"ASTANA\"",
+        "\"PRESIGHT AI HOLDING PLC\""
+      ]
+    ],
+    "nodes": [
+      "\"G42 (GROUP 42 HOLDING)",
+      "\"DELL\"",
+      "\"ASTANA\"",
+      "\"INTELLECTUAL PROPERTY\"",
+      "\"R&D LABORATORY\"",
+      "\"INTEL\"",
+      "\"MINISTRY OF DIGITAL DEVELOPMENT\"",
+      "\"SAMRUK-KAZYNA\"",
+      "\"TECHNOLOGY PARTNERS\"",
+      "\"PRESIGHT AI HOLDING PLC\""
+    ],
+    "chunk_ids": [
+      "chunk-d56facfbe37ff19bc9290feab8a62fe1"
+    ],
+    "occurrence": 0.5,
     "sub_communities": []
   }
 }
